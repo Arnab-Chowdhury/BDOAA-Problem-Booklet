@@ -2157,140 +2157,97 @@ The credit for extending our understanding of the universe beyond our immediate 
     \item The planet orbits a Sun-like star at a distance of $2\,\mathrm{AU}$. The satellite is at apoapsis ($d_a=4R_\oplus$), farthest from the star. The spherical satellite has an albedo of $A_b=0.7$, a uniform surface temperature and emits thermal radiation as a blackbody. Neglecting the planet's shadow and radiation, calculate the satellite's equilibrium temperature. \hfill[4]\\
     গ্রহটি একটি সূর্যসদৃশ তারাকে $2\,\mathrm{AU}$ দূরত্বে প্রদক্ষিণ করে। উপগ্রহটি দূরবিন্দুতে ($d_a=4R_\oplus$), তারা থেকে সর্বোচ্চ দূরত্বে অবস্থান করছে। গোলাকার উপগ্রহটির আলবিডো $A_b=0.7$, পৃষ্ঠের তাপমাত্রা সর্বত্র সমান এবং এটি কৃষ্ণবস্তুর মতো তাপ বিকিরণ করে। গ্রহের ছায়া ও বিকিরণ উপেক্ষা করে উপগ্রহটির সাম্যাবস্থার তাপমাত্রা নির্ণয় কর।
 \end{enumerate}
+
 % ==========================================
-% GREAT OPPOSITION — BDOAA REGIONAL 2018
+% GREAT OPPOSITION - BDOAA REGIONAL 2018
 % ==========================================
 
 \pr{Great Opposition}{R}{2018}
 
 \begin{wrapfigure}{r}{0.49\textwidth}
-	\centering
-	\vspace{-1.2em}
-	
-	\begin{tikzpicture}[
-		scale=0.43,
-		orbit/.style={
-			draw=black!75,
-			dashed,
-			dash pattern=on 6pt off 4pt,
-			line width=0.7pt
-		}
-		]
-		
-		% ======================================
-		% PANEL A — INITIAL CONFIGURATION
-		% ======================================
-		
-		\begin{scope}[shift={(0,0)}]
-			
-			% Circular orbits
-			\draw[orbit] (0,0) circle (1.0);
-			\draw[orbit] (0,0) circle (2.2);
-			
-			% Central star
-			\shade[
-			ball color=yellow!85!orange
-			] (0,0) circle (0.17);
-			
-			% Inner planet Y
-			\shade[
-			ball color=green!65!black
-			] (1.0,0) circle (0.20);
-			
-			\node[font=\large] at (1.47,0.02) {Y};
-			
-			% Outer planet X
-			\shade[
-			ball color=red!65!orange
-			] (2.2,0) circle (0.20);
-			
-			\node[font=\large] at (2.68,0.02) {X};
-			
-			% Baseline
-			\draw[
-			color=olive!30,
-			line width=1pt
-			] (-2.2,-2.7) -- (2.8,-2.7);
-			
-			% Panel label
-			\node[
-			fill=olive!50,
-			text=white,
-			rounded corners=2pt,
-			font=\bfseries\large,
-			inner sep=2pt
-			] at (-1.45,-2.7) {a};
-			
-		\end{scope}
-		
-		% ======================================
-		% PANEL B — AFTER SEVEN YEARS
-		% ======================================
-		
-		\begin{scope}[shift={(6.2,0)}]
-			
-			% Circular orbits
-			\draw[orbit] (0,0) circle (1.0);
-			\draw[orbit] (0,0) circle (2.2);
-			
-			% Central star
-			\shade[
-			ball color=yellow!85!orange
-			] (0,0) circle (0.17);
-			
-			% Planet Y is intentionally omitted.
-			% Students must determine its position.
-			
-			% Outer planet X after 90 degrees
-			\shade[
-			ball color=red!65!orange
-			] (0,2.2) circle (0.20);
-			
-			\node[font=\large] at (0,2.70) {X};
-			
-			% Baseline
-			\draw[
-			color=olive!30,
-			line width=1pt
-			] (-2.2,-2.7) -- (2.2,-2.7);
-			
-			% Panel label
-			\node[
-			fill=olive!50,
-			text=white,
-			rounded corners=2pt,
-			font=\bfseries\large,
-			inner sep=2pt
-			] at (-1.65,-2.7) {b};
-			
-		\end{scope}
-		
-	\end{tikzpicture}
-	
-	\vspace{-0.8em}
+    \centering
+    \vspace{-1.2em}
+    \begin{tikzpicture}[
+        scale=0.43,
+        orbit/.style={
+            draw=black!75,
+            dashed,
+            dash pattern=on 6pt off 4pt,
+            line width=0.7pt
+        }
+    ]
+
+        % Panel a
+        \begin{scope}
+            \draw[orbit] (0,0) circle (1.0);
+            \draw[orbit] (0,0) circle (2.2);
+
+            \shade[ball color=yellow!85!orange] (0,0) circle (0.17);
+            \shade[ball color=green!65!black] (1.0,0) circle (0.20);
+            \shade[ball color=red!65!orange] (2.2,0) circle (0.20);
+
+            \node at (1.47,0.02) {Y};
+            \node at (2.68,0.02) {X};
+
+            \draw[olive!30,line width=1pt]
+                (-2.2,-2.7) -- (2.8,-2.7);
+
+            \node[fill=olive!50,text=white,rounded corners=2pt,
+                font=\bfseries,inner sep=2pt]
+                at (-1.45,-2.7) {a};
+        \end{scope}
+
+        % Panel b
+        \begin{scope}[shift={(6.2,0)}]
+            \draw[orbit] (0,0) circle (1.0);
+            \draw[orbit] (0,0) circle (2.2);
+
+            \shade[ball color=yellow!85!orange] (0,0) circle (0.17);
+            \shade[ball color=red!65!orange] (0,2.2) circle (0.20);
+
+            \node at (0,2.70) {X};
+
+            \draw[olive!30,line width=1pt]
+                (-2.2,-2.7) -- (2.2,-2.7);
+
+            \node[fill=olive!50,text=white,rounded corners=2pt,
+                font=\bfseries,inner sep=2pt]
+                at (-1.65,-2.7) {b};
+        \end{scope}
+
+        \node[font=\scriptsize] at (3.1,-3.4) {Not to scale};
+
+    \end{tikzpicture}
+    \vspace{-0.8em}
 \end{wrapfigure}
 
-Two planets, X and Y, revolve counterclockwise around a star in circular orbits. The ratio of their orbital radii is $r_Y:r_X=1:5$. Initially, both planets are aligned with the star, as shown in Figure~$a$. Exactly $7$ years later, planet X has completed one-quarter of its orbit and reaches the position shown in Figure~$b$. Using Kepler's third law, $P^2\propto r^3$, determine the angular position of planet Y at that time, measured counterclockwise from its initial position. Indicate its position in Figure~$b$. \m{5}
+Two planets, X and Y, revolve counterclockwise around a star in circular orbits. The ratio of their orbital radii is $r_Y:r_X=1:5$. Initially, both planets are aligned with the star, as shown in Figure~a. Exactly 7 years later, planet X has completed one-quarter of its orbit, reaching the position shown in Figure~b. According to Kepler's third law, $P^2\propto r^3$, where $P$ is the orbital period. Determine the angular position of planet Y, measured counterclockwise from its initial position between $0^\circ$ and $360^\circ$. Mark its position in Figure~b. \hfill[5]
 
-দুটি গ্রহ X এবং Y বৃত্তাকার কক্ষপথে ঘড়ির কাঁটার বিপরীতে একটি তারাকে কেন্দ্র করে আবর্তন করে। তাদের কক্ষপথের ব্যাসার্ধের অনুপাত $r_Y:r_X=1:5$। প্রাথমিকভাবে গ্রহ দুটি ও তারাটি চিত্র $a$-এর ন্যায় একই সরলরেখায় অবস্থান করছিল। ঠিক $7$ বছর পর X গ্রহটি তার কক্ষপথের এক-চতুর্থাংশ অতিক্রম করে চিত্র $b$-এর অবস্থানে পৌঁছায়। কেপলারের তৃতীয় সূত্র $P^2\propto r^3$ ব্যবহার করে এই সময়ে Y গ্রহটির প্রাথমিক অবস্থান থেকে ঘড়ির কাঁটার বিপরীতে কৌণিক অবস্থান নির্ণয় করো। চিত্র $b$-তে গ্রহটির অবস্থান চিহ্নিত করো।
+X ও Y নামের দুটি গ্রহ একটি তারাকে কেন্দ্র করে বৃত্তাকার কক্ষপথে ঘড়ির কাঁটার বিপরীত দিকে আবর্তন করে। তাদের কক্ষপথের ব্যাসার্ধের অনুপাত $r_Y:r_X=1:5$। প্রাথমিকভাবে গ্রহ দুটি ও তারাটি চিত্র a-এর মতো একই সরলরেখায় অবস্থান করছিল। ঠিক 7 বছর পর X গ্রহটি তার কক্ষপথের এক-চতুর্থাংশ অতিক্রম করে চিত্র b-এর অবস্থানে পৌঁছায়। কেপলারের তৃতীয় সূত্র অনুযায়ী, $P^2\propto r^3$, যেখানে $P$ হলো কক্ষপথের পর্যায়কাল। Y গ্রহটির প্রাথমিক অবস্থান থেকে ঘড়ির কাঁটার বিপরীত দিকে $0^\circ$ থেকে $360^\circ$-এর মধ্যে এর কৌণিক অবস্থান নির্ণয় কর। চিত্র b-তে গ্রহটির অবস্থান চিহ্নিত কর।
 
-
-
+% ==========================================
+% ASTEROID BELT - BDOAA REGIONAL 2022
+% ==========================================
 
 \pr{Asteroid Belt}{R}{2022}
 
-A main-belt asteroid with mass $M_A = 10^{18}$ g and radius $R_A = 6\times 10^5$ cm initially lies in a circular orbit
-with radius $r = 3$ AU. It suffers a collision that suddenly and drastically changes its orbit; afterwards, its elliptical orbit is completely enclosed by its old one, and its perihelion distance is 1 AU.\\
-একটি গ্রহাণুর ভর $M_A = 10^{18}$ g এবং ব্যাসার্ধ $R_A = 6\times 10^5$ cm যা আপাতত বৃত্তাকার কক্ষপথে আছে যা ব্যাসার্ধ $r = 3$ AU। এই গ্রহাণু প্রায় বিভিন্ন সংঘর্ষে লিপ্ত হয় যার ফলে প্রায় এর কক্ষপথ পরিবর্তন হয়। অবশেষে এটি একটি উপবৃত্তাকার কক্ষপথে পরিবর্তিত হয়ে যায় যার মধ্যে তার পূর্বের কক্ষপথকে আটানো সম্ভব এবং অনুসুর দূরত্ব ১ জ্যোতির্বিদ্যা একক।   
+A main-belt asteroid initially orbits the Sun in a circular orbit of radius $3\,\mathrm{AU}$. It suffers a collision that suddenly changes its orbit to an ellipse lying entirely within its original orbit, with a perihelion distance of $1\,\mathrm{AU}$. Assume that Earth has a circular orbit and that both Earth and the asteroid orbit in the same plane and direction.\\
+গ্রহাণু বেষ্টনীর একটি গ্রহাণু প্রথমে $3\,\mathrm{AU}$ ব্যাসার্ধের বৃত্তাকার কক্ষপথে সূর্যকে প্রদক্ষিণ করছিল। একটি সংঘর্ষের ফলে এর কক্ষপথ হঠাৎ পরিবর্তিত হয়ে এমন একটি উপবৃত্তাকার কক্ষপথে পরিণত হয়, যা সম্পূর্ণভাবে পূর্বের কক্ষপথের ভেতরে অবস্থিত। নতুন কক্ষপথের অনুসূর দূরত্ব $1\,\mathrm{AU}$। ধরে নাও, পৃথিবীর কক্ষপথ বৃত্তাকার এবং পৃথিবী ও গ্রহাণু একই সমতলে একই দিকে সূর্যকে প্রদক্ষিণ করে।
 
 \begin{enumerate}[a.]
-	\item What is the semi-major axis length (in AU) and the eccentricity of the new orbit?\\
-	যদি কক্ষপথের অর্ধ প্রধানক্ষের আকার ১ জ্যোতির্বিদ্যা একক হয় তবে কক্ষপথের উৎকেন্দ্রিকতা কত?  
-	\item Lying in wait for the asteroid at $r = 1$ AU is the Earth. Suppose Earth were scheduled to be at the asteroid's perihelion at the same time as the asteroid. How fast will the asteroid be going relative to Earth when it reaches us? Will it hit Earth from behind, or will the Earth overtake  the asteroid?\\
-	গ্রহাণুটি ১ জ্যোতির্বিদ্যা একক দূরত্বে অপেক্ষা করছে যখন পৃথিবীকেও একই দিকে ধাবিত হচ্ছে। গ্রহাণুটি পৃথিবী সাপেক্ষে কত দ্রুত বেগে ছুটবে যখন আমাদের দিকে ধাবিত হয়। কক্ষপথের ঐ অবস্থানকে গ্রহাণুটি কি আগেই পৃথিবীকে পার করে যাবে না পরে? 
-	\item Suppose that we observe the interaction that changed the asteroid's orbit and therefore	know that the asteroid is headed our way. How much warning do we have (in years)?\\
-	ধর যে গ্রহাণুর একটি সংঘর্ষ আমরা পর্যবেক্ষণ করে জানতে পারলাম যে এবার এটি পৃথিবিতে আঘাত করবেই। আমাদের কাছে কত সময় রয়েছে এই ঘটনার পূর্বে (বছর এককে)?  
+    \item Find the semi-major axis and eccentricity of the new orbit. \hfill[2]\\
+    নতুন কক্ষপথের অর্ধ-প্রধান অক্ষের দৈর্ঘ্য ও উৎকেন্দ্রিকতা নির্ণয় কর।
+
+    \item Suppose we observe the collision and learn that the asteroid will encounter Earth at its perihelion. How much warning time do we have? \hfill[2]\\
+    ধরো, সংঘর্ষটি পর্যবেক্ষণ করে আমরা জানতে পারলাম যে গ্রহাণুটি অনুসূর বিন্দুতে পৃথিবীর সঙ্গে সংঘর্ষ ঘটাবে। আমাদের হাতে কত সময় আছে?
+
+    \item Neglecting Earth's gravity, calculate the asteroid's speed relative to Earth at the encounter. Will the asteroid catch up with Earth from behind, or will Earth overtake the asteroid? \hfill[4]\\
+    পৃথিবীর মহাকর্ষ উপেক্ষা করে সংঘর্ষের সময় পৃথিবীর সাপেক্ষে গ্রহাণুটির দ্রুতি নির্ণয় কর। গ্রহাণুটি কি পেছন থেকে পৃথিবীকে এসে ধরবে, নাকি পৃথিবী গ্রহাণুটিকে অতিক্রম করবে?
 \end{enumerate}
+
+% ===============================================
+% High Altitude Projectile - BDOAA REGIONAL 2023
+% ===============================================
 
 \pr{High Altitude Projectile}{R}{2023}
 An object is thrown at a certain angle from the surface of earth with a velocity of $\sqrt{\frac{4}{3}\frac{GM}{R}}$, its highest altitude is 3R above the surface of Earth;  where M is the mass of earth and R is the radius of earth.\\
