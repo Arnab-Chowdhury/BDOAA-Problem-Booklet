@@ -54,6 +54,26 @@ The corrected integrated Chapter 5 contains **22 active problems and 185 marks**
 | **Visibility of Bangladesh Satellite-1** (2018) | **Retained.** Defined a geostationary satellite, supplied the orbital radius, and clarified maximum latitude, visible surface fraction, and antenna elevation from a specified observer in Bangladesh. Used the satellite longitude 119.1° E and observer coordinates 24° N, 90° E rather than an unspecified latitude or a longitude-only geometry. Retain the Chapter 5 version as instructed; reconcile overlapping Chapter 2 content separately, without deleting this problem. | 3+3+4 = 10 |
 | **Subtotal** | 19 revised Regional problems | **140** |
 
+### 3.1 Response to the proposed marks for the eight previously unmarked problems
+
+The scientific audit proposed 56 marks across eight previously unmarked Regional problems. The table below compares those proposals with the allocations printed in the revised source. The rationale concerns the wording and required work in the revised questions; these are working editorial allocations, pending final review.
+
+| Problem | Audit's proposed marks | Revised marks | Rationale for the revised allocation |
+|---|---:|---:|---|
+| Orbital Period | 3+5 = 8 | 2+4 = 6 | Part (a) is a direct application of Kepler's third law and the half-period relation (2). Part (b) now asks for both minor-axis crossing times (4); the eccentricity and swept-area/time calculation are common to both arcs, and the second time follows by subtraction from the period. |
+| Asteroid Belt | 2+3+2 = 7 | 2+2+4 = 8 | The subparts have been reordered: orbital dimensions (2), warning time (2), then relative encounter speed and overtaking direction (4). The warning-time allocation is unchanged; the relative-speed subpart gains one mark for applying orbital energy or the vis-viva relation, comparing the two speeds consistently and identifying which body overtakes the other. |
+| Escape!! | 3 | Removed | Excluded from the revised collection; no marks retained. Escape-speed scaling is covered by the retained problems (see Section 5.1). |
+| Satellite Worlds | 4+3+3 = 10 | 4+2+4 = 10 | Keep four marks for estimating Titan's density. Part (b) directly reuses the radius and surface gravity obtained or supplied in part (a) to calculate the exobase escape speed (2). Part (c) now requires the mean molecular speed, its ratio to the escape speed and application of the retention criterion (4), rather than the earlier RMS-speed comparison. |
+| Realistic Orbits | 5+2 = 7 | 5+2 = 7 | Accepted unchanged. Deriving and solving the barycentric orbital-distance equation, including rejection of the overlapping solution, merits five marks; the mass ratio follows from the centre-of-mass relation (2). The increased moon radius does not change this allocation. |
+| Perturbed Circular Orbit | 3+4+4 = 11 | 4+3+4 = 11 | Retain the total of eleven marks, shifting one mark to part (a), which requires the initial circular speed, momentum conservation for the recoil in the radial direction and the resulting speed. Part (b) reuses these quantities to calculate changes in angular momentum and mechanical energy (3); the mass-comparison convention still needs clarification. Part (c) retains four marks for the new orbital parameters and the two apsidal distances. |
+| Shrinking Space | 3+2 = 5 | Removed | Excluded from the revised collection; no marks retained, for the thematic and modelling reasons in Section 5.1. |
+| To Breathe or Not to Breathe | 5 (internal split 2+2+1) | 3+2 = 5 | The original single question has been replaced by two parts. Allocate three marks to the molecular-speed and escape-speed calculations and the gas-retention conclusion, and two to determining the minimum planetary mass at fixed radius and temperature. The total is unchanged. |
+| **Total** | **56** | **47** | **Six retained questions; two removed.** |
+
+Of the 56 proposed marks, eight belonged to the two removed problems. The six retained problems therefore had 48 marks proposed in the audit and now carry 47 marks. The one-mark net reduction comes from reducing Orbital Period by two marks and increasing Asteroid Belt by one. All other changes redistribute marks internally without changing the corresponding problem totals.
+
+The 47 marks are already included in the revised Regional subtotal of 140 marks and the revised Chapter 5 total of 185 marks. The chapter is organised by topic and approximate difficulty rather than by mark total alone.
+
 ## 4. Important scientific checks on the revised questions
 
 These checks refer to the editor's revised text, not necessarily the previous audit's answer key.
